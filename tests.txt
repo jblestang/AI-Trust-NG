@@ -1,0 +1,44 @@
+OK: date originale exacte, identique et décroissante
+OK: calcul HMAC indépendant et format canonique de TOUS les champs
+REJET: date originale modifiée
+REJET: type PDU modifié
+REJET: valeur champ modifiée
+REJET: champ supprimé (encodage valide)
+REJET: champ ajouté (encodage valide)
+REJET: champs réordonnés (encodage valide)
+REJET: identifiant champ modifié
+REJET: nombre de tokens modifié
+REJET: identifiant flux modifié
+REJET: séquence modifiée
+REJET: longueur modifiée
+REJET: HMAC modifié
+REJET: suppression initiale
+REJET: suppression intermédiaire
+REJET: suppression finale
+REJET: duplication PDU
+REJET: ajout final
+REJET: réorganisation
+REJET: rejeu ancien
+REJET: capture vide
+REJET: enregistrement tronqué
+LIMITE: ancien checkpoint valide si sélectionné à tort (fraîcheur externe obligatoire)
+REJET: checkpoint modifié
+OK: PCAP UDP multi-PDU
+REJET: PDU retirée à l'intérieur d'un datagramme UDP
+OK: PCAP TCP (segmentation, réordre, retransmission, chevauchement identique, wrap seq)
+REJET TCP: trou
+REJET TCP: chevauchement contradictoire
+REJET TCP: FIN absent
+REJET TCP: SYN absent
+REJET TCP: octets après FIN
+REJET TCP: PDU supprimée
+REJET: données PDU hors domaine
+OK: reprise après abort, suffixe non engagé supprimé
+OK: suffixe déchiré supprimé
+OK: continuité et rejet de l'ancien préfixe
+OK: transmission réelle UDP A -> B et vérification locale
+OK: transmission réelle TCP A -> B et vérification locale
+REJET: réception TCP interrompue (capture partielle)
+OK: enregistrement engagé survit même sans retour à l'appelant
+REJET: journal engagé tronqué, échec fermé
+TOUS LES TESTS RÉUSSIS

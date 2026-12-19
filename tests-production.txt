@@ -1,0 +1,1 @@
+OK: binaire production sans hooks, keygen + encode + ingest + verify (horloge réelle)

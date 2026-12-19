@@ -1,0 +1,21 @@
+ancre=0 head=2000 retenues=2000 segments=2 head_time=1000010
+REJET : suppression PDU au milieu d'un intervalle
+REJET : troncature à un checkpoint authentique avec référence finale indépendante
+ancre=1000 head=2000 retenues=1000 segments=1 head_time=1000010
+OK : validation depuis une séquence non nulle
+ancre=2000 head=2000 retenues=0 segments=0 head_time=1000010
+ancre=2000 head=2001 retenues=1 segments=1 head_time=1086411
+OK : purge totale et poursuite monotone
+ancre=2000 head=2001 retenues=1 segments=1 head_time=1086411
+ancre=2000 head=2002 retenues=2 segments=2 head_time=1086413
+ancre=2001 head=2002 retenues=1 segments=1 head_time=1086413
+OK : crash entre publication ancre et suppression
+REJET : recul horloge A
+REJET : segment engagé corrompu non purgé
+AUTHENTIFIÉ SUR INTERVALLE OBSERVÉ SEULEMENT : 20 PDU, ancre 10 -> 30, 0 PDU avant ancre non vérifiées ; FRAÎCHEUR INCONNUE ; extrémités non certifiées
+OK : B rejoint après diffusion de 10 PDU, vérifie les 20 suivantes
+REJET : ancien checkpoint avec état B préexistant
+LIMITE : première observation n'établit pas la fraîcheur absolue
+OK : 3 lots de 1000 PDU à cadence de 1 lot/s transmis en UDP sur boucle locale
+MESURE LOCALE : 100,000 PDU en 2.239 s = 44,662 PDU/s (hors réseau, 100 lots, fsync)
+TOUS LES TESTS WINDOW RÉUSSIS

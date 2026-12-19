@@ -1,0 +1,12 @@
+OK: 11 observations, 2 lignes mutualisées, 8 destinataires
+OK: PCAP témoin séparé, plusieurs PDU/UDP du protocole fictif; échec extracteur rejeté
+OK: permutation et PCAP exhaustif par destinataire
+OK: rejeu, suppression, ajout, contenu/date modifiés, couverture inconnue
+OK: signature publique, rejeu du journal, altération archive et stockage, table destinataires
+OK: arrêt brutal simulé avant/après engagement et nouvelle session
+OK: purge glissante 24 h, interruption après ancre et récupération
+OK: consultation locale pendant acquisition (verrou partagé)
+UDP A: ANCRE=0 TÊTE=5 BLOCS=5 B: ANCRE=0 TÊTE=5 BLOCS=5
+OK: diode simulée UDP loopback 8 × 1000 PDU/s, 24 000 occurrences
+BENCH local: 160000 occurrences / 3.141s = 50941 occurrences/s
+TOUS LES TESTS EVD1 PASSENT
