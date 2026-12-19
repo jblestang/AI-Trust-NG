@@ -1,0 +1,25 @@
+# Build outputs
+/evidence
+/evidence-test
+/flux
+/target/
+*.rlib
+*.o
+__pycache__/
+*.pyc
+# Private keys, captures, journals and local evidence
+*.secret
+*.key
+*.pem
+*.pcap
+*.pcapng
+*.evd
+*.evx
+*.bin
+*.evtmp
+/journal-*/
+/verif-tiers/
+/core
+/core.*
+/tmp*/
+.env
