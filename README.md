@@ -1,5 +1,7 @@
 # EVD1 — journal signé d'émission par destinataire (Rust + Verus)
 
+> **Évolution EVD2** : voir [guide EVD2](README-EVD2.md) et [lecture de la preuve](EVD2-PREUVE.md). Format de preuve distinct ; TPM et qualification cible à finaliser.
+
 Cette version remplace le modèle RFL2/HMAC comme solution recommandée.
 Les fichiers et scripts historiques sont conservés pour compatibilité et
 non-régression, pas pour établir une non-répudiation. Le binaire à utiliser

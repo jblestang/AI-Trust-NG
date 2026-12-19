@@ -1,0 +1,17 @@
+OK: 11 observations, compteur cumulatif signé, couverture physique UNKNOWN
+OK: comparaison par fusion, permutation, compteurs, ajout/suppression/rejeu/altération
+OK: PCAP témoin séparé; échec extracteur avant verdict
+OK: preuve Merkle individuelle, 548 octets; chemin modifié rejeté
+OK: archive publique, rejeu journal, corruption bloc
+OK: quatre coupures simulées WAL/segment/tête/effacement; pas de double comptage local
+OK: corruption du WAL détectée avant signature
+OK: purge glissante 24 h et interruption après ancre
+OK: signature ECDSA équivalente, chaînage du message inchangé
+OK: ECDSA P-256 logiciel, format DER/raw et échec PKCS#11 sans repli (TPM NON TESTÉ)
+OK: fusion multi-niveaux 160000 clés; acquisition 29112/s; vérification 4.989s
+OK: 24 000 occurrences à 8 × 1000/s sur UDP loopback, première copie de chaque fragment perdue
+OK: arrivée tardive et bloc totalement perdu => intervalle incomplet
+OK: bloc 2 reçu avant bloc 1, réordonnancement borné sans double comptage
+OK: heartbeat signé pendant silence; aucun faux compteur
+OK: production sans hooks, horloge réelle
+TOUS LES TESTS EVD2 PASSENT
