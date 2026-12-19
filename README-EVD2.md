@@ -1,8 +1,9 @@
 # EVD2 — Journal d'observations signé, Rust + Verus
 
 EVD2 est une évolution incompatible du format de preuve EVD1 ;
-les fichiers EVD1 restent disponibles. Commencer par
-[Lire et comprendre la preuve](EVD2-PREUVE.md).
+les fichiers EVD1 restent disponibles. Commencer par le
+[guide de la preuve formelle pour débutants](PREUVE-FORMELLE-DEBUTANT.md),
+puis consulter [les contrats et le périmètre de preuve](EVD2-PREUVE.md).
 
 ## Architecture et périmètre
 

@@ -1,5 +1,7 @@
 # Lire et comprendre la preuve EVD2
 
+> Découverte de Verus : lire d’abord le [guide pas à pas pour débutants](PREUVE-FORMELLE-DEBUTANT.md).
+
 **Ce que nous prouvons : une comparaison de multisets d'observations
 authentifiées, pas une capture exhaustive du réseau.** Le code Rust exécuté
 par A et B appelle directement les fonctions vérifiées par Verus. Il n'y a
