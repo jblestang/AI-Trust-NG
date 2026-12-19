@@ -1,0 +1,22 @@
+# Example only: adapt provider and module installation to the target.
+# Do not put an inline PIN here or in the PKCS#11 URI.
+openssl_conf = evd2_init
+
+[evd2_init]
+providers = evd2_providers
+
+[evd2_providers]
+default = evd2_default
+pkcs11 = evd2_pkcs11
+
+[evd2_default]
+activate = 1
+
+[evd2_pkcs11]
+activate = 1
+# If not discovered from the provider's default search path:
+# module = /actual/path/to/ossl-modules/pkcs11.so
+pkcs11-module-path = /actual/path/to/libtpm2_pkcs11.so
+# Configure PIN source using the installed provider's documented method.
+# Restrict its permissions to the dedicated service account.
+# pkcs11-module-token-pin = file:/run/credentials/evd2/pin

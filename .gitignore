@@ -23,3 +23,8 @@ __pycache__/
 /core.*
 /tmp*/
 .env
+# EVD2 local binaries, temporary query runs and individual proofs
+/evd2
+/evd2-test
+/evd2-query-*/
+*.evr
